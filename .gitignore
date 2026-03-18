@@ -1,0 +1,51 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider
+.idea/
+*.iml
+
+# NuGet
+packages/
+*.nupkg
+
+# Secrets (comentar si quieres ignorar appsettings.json)
+# appsettings.json
+
+# Uploads (archivos de usuarios)
+uploads/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test results
+TestResults/
+coverage/
+
+# Deploy
+publish/
+wwwroot/lib/
+
+# Scaffolding
+ScaffoldingReadMe.txt

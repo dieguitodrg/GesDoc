@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">GesDoc</h1>
+    <p class="lead">Gestión Documental</p>
+    
+    <div class="mt-4">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a asp-controller="Documentos" asp-action="Index" class="btn btn-primary btn-lg">
+                <i class="bi bi-folder me-2"></i>Ir a Documentos
+            </a>
+        }
+        else
+        {
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-primary btn-lg">
+                <i class="bi bi-box-arrow-in-right me-2"></i>Iniciar Sesión
+            </a>
+        }
+    </div>
+</div>
